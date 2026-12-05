@@ -1,12 +1,12 @@
-Online Examination System
+# Online Examination System
 
-Project Overview
+# Project Overview
 
 The Online Examination System is a full-stack web application developed using the MERN Stack (MongoDB, Express.js, React.js, and Node.js).
 
 The main objective of this project is to conduct online examinations in an efficient, secure, and user-friendly manner. It provides separate functionalities for administrators and students to manage examinations, attend tests, and view results.
 
-Objectives
+# Objectives
 
 To provide an online platform for conducting examinations.
 
