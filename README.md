@@ -22,7 +22,7 @@ To reduce manual work in the examination process.
 
 Technologies Used
 
-Frontend
+# Frontend
 
 React.js
 
@@ -36,7 +36,7 @@ Axios
 
 React Router DOM
 
-Backend
+# Backend
 
 Node.js
 
@@ -60,7 +60,7 @@ Visual Studio Code
 
 Git and GitHub
 
-Postman (optional for API testing)
+# Postman (optional for API testing)
 
 Main Modules
 
@@ -122,7 +122,7 @@ Pass or fail status.
 
 Admin access to examination results.
 
-Key Features
+# Key Features
 
 Separate login for Admin and Students.
 
@@ -140,7 +140,7 @@ Student and examination management.
 
 Responsive and user-friendly interface.
 
-Project Structure
+# Project Structure
 
 Online-Examination-System/
 │
@@ -164,11 +164,12 @@ Online-Examination-System/
 ├── .gitignore
 └── README.md
 
+
 Installation and Setup
 
 Prerequisites
 
-Install the following before running the project:
+# Install the following before running the project:
 
 Node.js and npm
 
@@ -187,7 +188,7 @@ Step 2: Setup Backend
 cd backend
 npm install
 
-Create a .env file inside the backend folder and configure the following variables:
+# Create a .env file inside the backend folder and configure the following variables:
 
 PORT=5000
 JWT_SECRET=your_private_secret
@@ -195,7 +196,7 @@ ADMIN_NAME=System Admin
 ADMIN_EMAIL=admin@gmail.com
 ADMIN_PASSWORD=your_admin_password
 
-Start the backend server:
+* Start the backend server:
 
 npm run dev
 
@@ -209,11 +210,11 @@ npm run dev
 
 Step 4: Access the Application
 
-Frontend:
+# Frontend:
 
 http://localhost:5173
 
-Backend:
+# Backend:
 
 http://localhost:5000
 
@@ -221,13 +222,13 @@ Make sure MongoDB is running before starting the backend.
 
 Step 5: Create Admin Account
 
-Run the admin creation script from the backend directory:
+# Run the admin creation script from the backend directory:
 
 node scripts/createAdmin.js
 
-Use the admin credentials configured in your backend .env file to log in.
+# Use the admin credentials configured in your backend .env file to log in.
 
-Future Enhancements
+# Future Enhancements
 
 Email notifications for examination results.
 
@@ -239,12 +240,13 @@ Improved examination analytics.
 
 Additional security and monitoring features.
 
-Author
+# Author
 
 Rohith L
 
 BCA – Bachelor of Computer Applications
 
-Project Type
+# Project Type
 
 Academic Full-Stack Web Development Project
+
